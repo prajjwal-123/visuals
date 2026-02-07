@@ -1,0 +1,72 @@
+Question 1: Total Sales (Card Visual)
+● Fields: Drag Sales into the "Fields" or "Values" bucket.
+● Aggregation: Ensure it is set to Sum.
+● Formatting: Use a large font size and perhaps a data label with "Millions" or
+"Thousands" for readability.
+● Insight: This is your primary KPI, providing the "big picture" revenue figure at a glance.
+● ______________________________________________________________________
+Question 2: Total Sales by Ship Mode (Donut Chart)
+● Legend: Ship Mode
+● Values: Sales
+● Insight: In most retail data, Standard Class generates the highest sales because it’s
+the most cost-effective option for the majority of customers.
+● ______________________________________________________________________
+Question 3: Sales Trend Over Time (Line Chart)
+● X-Axis: Order Date (drilled down to Year and Month)
+● Y-Axis: Sales
+● Seasonal Pattern: Look for a significant spike in November and December. Retail
+typically sees a Q4 surge due to holiday shopping, followed by a sharp dip in January.
+● ______________________________________________________________________
+Question 4: Sales by Category (Bar Chart)
+● Y-Axis: Category
+● X-Axis: Sales
+● Formatting: Sort the bars in descending order.
+● Insight: This helps identify which major product group (Technology, Furniture, or Office
+Supplies) is your "cash cow."
+● ______________________________________________________________________
+Question 5: Sales by Month & Category (Matrix Visual)
+● Rows: Order Date (Month)
+● Columns: Category
+● Values: Sales
+● Highest Sales Month: Look at the "Total" column on the far right. Usually, December or
+November will show the highest total across all categories. Use "Conditional Formatting"
+(color scales) to make the highest cell pop.
+Question 6: Sales Breakdown (Decomposition Tree)
+● Analyze: Sales
+● Explain By: Category, Sub-Category, and Country/Region.
+● Function: Click the "+" icon next to the Sales bar to drill down into specific categories to
+see which sub-categories (like "Phones" or "Copiers") are contributing the most.
+● ______________________________________________________________________
+Question 7: Discount vs. Profit (Scatter Chart)
+● X-Axis: Discount (Sum or Average)
+● Y-Axis: Profit (Sum)
+● Values/Legend: Sub-Category
+● Outliers: Check the bottom-right quadrant. If you see sub-categories there, it means
+high discounts are leading to negative profits (losses). This is a critical efficiency check.
+● ______________________________________________________________________
+Question 8: Orders by Customer Segment (Funnel Chart)
+● Group: Segment
+● Values: Count of Order ID (Use a count of unique orders, not the sum of sales).
+● Insight: This shows the distribution of your customer base. Typically, the "Consumer"
+segment is at the top (largest), followed by "Corporate" and "Home Office."
+● ______________________________________________________________________
+Question 9: Profit by Category within Countries (Waterfall Chart)
+● Category: Category
+● Breakdown: Country
+● Values: Profit
+● Insight: This shows the cumulative effect of profit. It illustrates how much each category
+adds (or subtracts) from the total profit across different geographical markets.
+● ______________________________________________________________________
+Question 10: Sales and Profit Over Time (Dual-Axis Line Chart)
+● X-Axis: Order Date (Month)
+● Y-Axis: Sales
+● Secondary Y-Axis: Profit
+● Insight: This allows you to see if Profit scales with Sales. If Sales go up but Profit goes
+down in a specific month, you may have high overhead or shipping costs during that
+period.
+Quick Summary Table
+Visual Key Takeaway
+Card Total Revenue
+Donut Dominance of Standard Shipping
+Line Q4 Holiday Seasonality
+Scatter Danger zones (High Discount = Low Profit)
